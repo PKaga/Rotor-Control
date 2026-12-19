@@ -1,3 +1,5 @@
+<img width="1054" height="498" alt="image" src="https://github.com/user-attachments/assets/b5029dd4-8387-43e4-bc90-53add1d9b37f" />
+
 # RotorControl
 
 Antenna rotator control for amateur radio (Windows, Python 3, PyQt5).
